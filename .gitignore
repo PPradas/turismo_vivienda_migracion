@@ -1,0 +1,45 @@
+# Datos crudos (CSVs y ZIPs del INE, ~984 MB)
+# La app usa los parquets en outputs/tables/ directamente
+data/*
+!data/ccaa_nuts2.geojson
+
+# Outputs generados (excepto los parquets y config que necesita la app)
+outputs/tables/*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+.env
+
+# Notebooks (solo para desarrollo local)
+notebooks/
+.ipynb_checkpoints/
+*.ipynb
+
+# Scripts de análisis local
+run_models_check.py
+results_output.txt
+lanzar_app.bat
+environment.yml
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
