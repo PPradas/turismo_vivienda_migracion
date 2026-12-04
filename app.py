@@ -80,7 +80,7 @@ def _mejor_año_col(col, scale=1):
 # ── Título ────────────────────────────────────────────────────────────────────
 st.title("🏠 Turismo, Inmigración y Vivienda en España")
 st.markdown(
-    f"Análisis de flujos y su impacto sobre el mercado residencial · "
+    f"Análisis de la relación entre flujos turísticos, migratorios y el mercado de la vivienda en España · "
     f"**Datos INE {YEAR_START}–{YEAR_END}**"
 )
 
