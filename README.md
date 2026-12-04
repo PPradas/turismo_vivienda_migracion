@@ -2,7 +2,7 @@
 
 ## 1. Propósito
 
-España enfrenta simultáneamente más de 100 millones de llegadas turísticas anuales y saldos migratorios récord, en un contexto de grave crisis de vivienda. Ambos fenómenos presionan el mercado residencial en la misma dirección: el turismo reduce la oferta de alquiler al desviar inmuebles al uso vacacional; la inmigración incrementa la demanda. Sin embargo, no existe una herramienta integrada que permita monitorizar y anticipar estas dinámicas de forma conjunta.
+España enfrenta simultáneamente cerca de 94 millones de llegadas turísticas anuales y saldos migratorios récord, en un contexto de grave crisis de vivienda. Ambos fenómenos presionan el mercado residencial en la misma dirección: el turismo reduce la oferta de alquiler al desviar inmuebles al uso vacacional; la inmigración incrementa la demanda. Sin embargo, no existe una herramienta integrada que permita monitorizar y anticipar estas dinámicas de forma conjunta.
 
 El objetivo de este proyecto es analizar la relación entre los flujos turísticos y migratorios y su impacto sobre el mercado de la vivienda en España, caracterizando los patrones estructurales que dominan este fenómeno en distintos tipos de territorio, con una metodología reproducible útil para investigadores y gestores públicos.
 
